@@ -4,21 +4,21 @@
 
 ## أحدث إصدار
 
-- **الإصدار:** `3.53`
-- **versionCode:** `83`
+- **الإصدار:** `3.54`
+- **versionCode:** `84`
 - **اسم الحزمة:** `com.teqanyco.fadi.tahweel`
 - **التوقيع:** `CN=Tahweel`
 
 ### تحميل مباشر
 
-[تحميل Tahweel-3.53-MD3.apk](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/download/v3.53/Tahweel-3.53-MD3.apk)
+[تحميل Tahweel-3.54-MD3.apk](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/download/v3.54/Tahweel-3.54-MD3.apk)
 
-[صفحة الإصدار v3.53](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/tag/v3.53)
+[صفحة الإصدار v3.54](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/tag/v3.54)
 
 ## التثبيت
 
 ```bash
-adb install -r Tahweel-3.53-MD3.apk
+adb install -r Tahweel-3.54-MD3.apk
 ```
 
 أو افتح ملف APK على الجهاز واسمح بالتثبيت من مصدر غير معروف عند الحاجة.
@@ -28,8 +28,14 @@ adb install -r Tahweel-3.53-MD3.apk
 ## التحقق من الملف
 
 ```text
-SHA-256: 2ad05b87335aa6288d7ebc0785c60ecf299dd485c1512f220b8297f317f35ee7
+SHA-256: a6311dca7353edc052d16cbb9b0929800d796247ecbcaff157a1ff71a9661628
 ```
+
+## أبرز تغييرات 3.54
+
+- استكمال توحيد ألوان الواجهة: لم يعد يوجد أي لون مكتوب مباشرة في ملفات الأنماط، وأصبحت كلها مراجع إلى `res/values/colors.xml`.
+- تصغير نص حقل كلمة المرور إلى 24sp لمنع قص النص في شاشات الدخول.
+- الحفاظ على إصلاح ظهور الأرقام في حقول الهاتف والرصيد والسعر.
 
 ## أبرز تغييرات 3.53
 
