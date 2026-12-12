@@ -4,21 +4,21 @@
 
 ## أحدث إصدار
 
-- **الإصدار:** `3.54`
-- **versionCode:** `84`
+- **الإصدار:** `3.56`
+- **versionCode:** `86`
 - **اسم الحزمة:** `com.teqanyco.fadi.tahweel`
 - **التوقيع:** `CN=Tahweel`
 
 ### تحميل مباشر
 
-[تحميل Tahweel-3.54-MD3.apk](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/download/v3.54/Tahweel-3.54-MD3.apk)
+[تحميل Tahweel-3.56-MD3.apk](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/download/v3.56/Tahweel-3.56-MD3.apk)
 
-[صفحة الإصدار v3.54](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/tag/v3.54)
+[صفحة الإصدار v3.56](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/tag/v3.56)
 
 ## التثبيت
 
 ```bash
-adb install -r Tahweel-3.54-MD3.apk
+adb install -r Tahweel-3.56-MD3.apk
 ```
 
 أو افتح ملف APK على الجهاز واسمح بالتثبيت من مصدر غير معروف عند الحاجة.
@@ -28,8 +28,17 @@ adb install -r Tahweel-3.54-MD3.apk
 ## التحقق من الملف
 
 ```text
-SHA-256: a6311dca7353edc052d16cbb9b0929800d796247ecbcaff157a1ff71a9661628
+SHA-256: fc216840067c1c217c96b159c7f0ef5a11466ebfc374371698d39163f4e55c29
 ```
+
+## أبرز تغييرات 3.56
+
+- إصلاح زر **تعديل** في بطاقات إعدادات التحويل: أصبح يفتح نافذة تعديل النموذج ويستجيب للضغط.
+- إصلاح حفظ رقم الزبون وطريقة التحويل وكود الرصيد من نافذة التعديل، مع رسالة نجاح واضحة.
+- تحسين نافذة التعديل: عرض أوسع، حقول بارتفاع 48dp، وعرض الأكواد الطويلة في سطر واحد بخط 14sp.
+- تصغير أزرار الحفظ والحذف وجعلها منسقة بدل الأزرار الحمراء الكبيرة الممتدة.
+- إخفاء لوحة المفاتيح القديمة غير المنسقة داخل نافذة التعديل واستخدام لوحة مفاتيح النظام.
+- الحفاظ على نفس الشاشات والمنطق والصلاحيات وقاعدة البيانات.
 
 ## أبرز تغييرات 3.54
 
