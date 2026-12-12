@@ -4,21 +4,21 @@
 
 ## أحدث إصدار
 
-- **الإصدار:** `3.58`
-- **versionCode:** `88`
+- **الإصدار:** `3.59`
+- **versionCode:** `89`
 - **اسم الحزمة:** `com.teqanyco.fadi.tahweel`
 - **التوقيع:** `CN=Tahweel`
 
 ### تحميل مباشر
 
-[تحميل Tahweel-3.58-MD3.apk](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/download/v3.58/Tahweel-3.58-MD3.apk)
+[تحميل Tahweel-3.59-MD3.apk](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/download/v3.59/Tahweel-3.59-MD3.apk)
 
-[صفحة الإصدار v3.58](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/tag/v3.58)
+[صفحة الإصدار v3.59](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/tag/v3.59)
 
 ## التثبيت
 
 ```bash
-adb install -r Tahweel-3.58-MD3.apk
+adb install -r Tahweel-3.59-MD3.apk
 ```
 
 أو افتح ملف APK على الجهاز واسمح بالتثبيت من مصدر غير معروف عند الحاجة.
@@ -28,8 +28,14 @@ adb install -r Tahweel-3.58-MD3.apk
 ## التحقق من الملف
 
 ```text
-SHA-256: e71469f64ae2cb9e132f34c5811d3d63bcc1d3f9d8165548a3bb4cab1b67a6e6
+SHA-256: 47c68cdc3bbd8a864296e935b994a7551ac4db808821b7156df437ad5afb608e
 ```
+
+## أبرز تغييرات 3.59
+
+- توحيد أحجام النصوص في واجهات التطبيق باستخدام `sp` بدل `dip`، لتحسين القراءة عند تكبير خط النظام.
+- إخفاء لوحة المفاتيح بعد حفظ بيانات الزبون في شاشة الإضافة.
+- الإبقاء على تحسينات 3.58: إخفاء الكيبورد بعد حفظ نموذج التحويل.
 
 ## أبرز تغييرات 3.58
 
