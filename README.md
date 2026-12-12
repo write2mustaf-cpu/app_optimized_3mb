@@ -4,21 +4,21 @@
 
 ## أحدث إصدار
 
-- **الإصدار:** `3.52`
-- **versionCode:** `82`
+- **الإصدار:** `3.53`
+- **versionCode:** `83`
 - **اسم الحزمة:** `com.teqanyco.fadi.tahweel`
 - **التوقيع:** `CN=Tahweel`
 
 ### تحميل مباشر
 
-[تحميل Tahweel-3.52-MD3.apk](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/download/v3.52/Tahweel-3.52-MD3.apk)
+[تحميل Tahweel-3.53-MD3.apk](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/download/v3.53/Tahweel-3.53-MD3.apk)
 
-[صفحة الإصدار v3.52](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/tag/v3.52)
+[صفحة الإصدار v3.53](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/tag/v3.53)
 
 ## التثبيت
 
 ```bash
-adb install -r Tahweel-3.52-MD3.apk
+adb install -r Tahweel-3.53-MD3.apk
 ```
 
 أو افتح ملف APK على الجهاز واسمح بالتثبيت من مصدر غير معروف عند الحاجة.
@@ -28,11 +28,13 @@ adb install -r Tahweel-3.52-MD3.apk
 ## التحقق من الملف
 
 ```text
-SHA-256: ed774573e4a2ca355879b05fa7b5efa1ce38a7ad4bcd5f2aa749b2d2ac0d4ebe
+SHA-256: 2ad05b87335aa6288d7ebc0785c60ecf299dd485c1512f220b8297f317f35ee7
 ```
 
-## أبرز تغييرات 3.52
+## أبرز تغييرات 3.53
 
+- إصلاح عدم ظهور الأرقام المكتوبة داخل حقول الإدخال (ضبط ارتفاع الحقول والحشوة الرأسية).
+- تحسين وضوح النص في حقول الهاتف والرصيد والسعر وجميع حقول النماذج.
 - توحيد الألوان في `res/values/colors.xml` باستخدام رموز `ds_*`.
 - توحيد الحقول والأزرار والبطاقات والحدود والزوايا.
 - بطاقات النماذج في إعدادات التحويل أصبحت بعرض كامل.
