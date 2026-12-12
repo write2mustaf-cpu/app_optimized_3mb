@@ -4,21 +4,21 @@
 
 ## أحدث إصدار
 
-- **الإصدار:** `3.56`
-- **versionCode:** `86`
+- **الإصدار:** `3.57`
+- **versionCode:** `87`
 - **اسم الحزمة:** `com.teqanyco.fadi.tahweel`
 - **التوقيع:** `CN=Tahweel`
 
 ### تحميل مباشر
 
-[تحميل Tahweel-3.56-MD3.apk](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/download/v3.56/Tahweel-3.56-MD3.apk)
+[تحميل Tahweel-3.57-MD3.apk](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/download/v3.57/Tahweel-3.57-MD3.apk)
 
-[صفحة الإصدار v3.56](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/tag/v3.56)
+[صفحة الإصدار v3.57](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/tag/v3.57)
 
 ## التثبيت
 
 ```bash
-adb install -r Tahweel-3.56-MD3.apk
+adb install -r Tahweel-3.57-MD3.apk
 ```
 
 أو افتح ملف APK على الجهاز واسمح بالتثبيت من مصدر غير معروف عند الحاجة.
@@ -28,8 +28,15 @@ adb install -r Tahweel-3.56-MD3.apk
 ## التحقق من الملف
 
 ```text
-SHA-256: fc216840067c1c217c96b159c7f0ef5a11466ebfc374371698d39163f4e55c29
+SHA-256: 9cb37133a22a1d7949c1f1451d0ab92f2cf2c870fa2067d813650282efab1602
 ```
+
+## أبرز تغييرات 3.57
+
+- إخفاء زر «حذف» من نافذة إضافة نموذج جديد؛ كان يظهر بلا داعٍ وقد يسبب سلوكاً غير صحيح.
+- إخفاء صف الرصيد الفارغ من بطاقات إعدادات التحويل، فأصبحت البطاقات أقصر وأكثر ترتيباً.
+- إضافة تلميح واضح أعلى القائمة: «اضغط تعديل على النموذج لتغيير رقم الزبون أو طريقة التحويل».
+- الإبقاء على إصلاحات 3.56: زر التعديل يعمل، والحفظ من النافذة يعمل، والأزرار صغيرة ومنسقة.
 
 ## أبرز تغييرات 3.56
 
