@@ -4,21 +4,21 @@
 
 ## أحدث إصدار
 
-- **الإصدار:** `3.57`
-- **versionCode:** `87`
+- **الإصدار:** `3.58`
+- **versionCode:** `88`
 - **اسم الحزمة:** `com.teqanyco.fadi.tahweel`
 - **التوقيع:** `CN=Tahweel`
 
 ### تحميل مباشر
 
-[تحميل Tahweel-3.57-MD3.apk](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/download/v3.57/Tahweel-3.57-MD3.apk)
+[تحميل Tahweel-3.58-MD3.apk](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/download/v3.58/Tahweel-3.58-MD3.apk)
 
-[صفحة الإصدار v3.57](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/tag/v3.57)
+[صفحة الإصدار v3.58](https://github.com/write2mustaf-cpu/app_optimized_3mb/releases/tag/v3.58)
 
 ## التثبيت
 
 ```bash
-adb install -r Tahweel-3.57-MD3.apk
+adb install -r Tahweel-3.58-MD3.apk
 ```
 
 أو افتح ملف APK على الجهاز واسمح بالتثبيت من مصدر غير معروف عند الحاجة.
@@ -28,8 +28,13 @@ adb install -r Tahweel-3.57-MD3.apk
 ## التحقق من الملف
 
 ```text
-SHA-256: 9cb37133a22a1d7949c1f1451d0ab92f2cf2c870fa2067d813650282efab1602
+SHA-256: e71469f64ae2cb9e132f34c5811d3d63bcc1d3f9d8165548a3bb4cab1b67a6e6
 ```
+
+## أبرز تغييرات 3.58
+
+- إخفاء لوحة المفاتيح تلقائياً بعد حفظ نموذج التحويل (تعديل أو إضافة).
+- الإبقاء على تحسينات 3.57: إخفاء زر الحذف عند الإضافة، وتقصير بطاقات الإعدادات، والتلميح التوضيحي.
 
 ## أبرز تغييرات 3.57
 
